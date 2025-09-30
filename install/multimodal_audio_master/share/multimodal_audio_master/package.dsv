@@ -1,0 +1,9 @@
+source;share/multimodal_audio_master/hook/pythonpath.ps1
+source;share/multimodal_audio_master/hook/pythonpath.dsv
+source;share/multimodal_audio_master/hook/pythonpath.sh
+source;share/multimodal_audio_master/hook/ament_prefix_path.ps1
+source;share/multimodal_audio_master/hook/ament_prefix_path.dsv
+source;share/multimodal_audio_master/hook/ament_prefix_path.sh
+source;../../build/multimodal_audio_master/share/multimodal_audio_master/hook/pythonpath_develop.ps1
+source;../../build/multimodal_audio_master/share/multimodal_audio_master/hook/pythonpath_develop.dsv
+source;../../build/multimodal_audio_master/share/multimodal_audio_master/hook/pythonpath_develop.sh

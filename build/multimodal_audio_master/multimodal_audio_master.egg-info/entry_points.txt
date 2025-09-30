@@ -1,0 +1,5 @@
+[console_scripts]
+audio_llm_bridge = multimodal_audio_master.audio_llm_bridge:main
+audio_receive_save = multimodal_audio_master.audio_receive_save:main
+audio_send_file = multimodal_audio_master.audio_send_file:main
+

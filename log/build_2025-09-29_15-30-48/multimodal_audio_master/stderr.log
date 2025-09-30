@@ -1,0 +1,5 @@
+  File "/home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/audio_debug.py", line 35
+    except Keyboard
+                   ^
+SyntaxError: expected ':'
+

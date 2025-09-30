@@ -1,0 +1,28 @@
+[0.403s] Invoking command in '/home/pablo/master_ws/src/multimodal_audio_master': PYTHONPATH=/home/pablo/master_ws/build/multimodal_audio_master/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/multimodal_audio_master build --build-base /home/pablo/master_ws/build/multimodal_audio_master/build install --record /home/pablo/master_ws/build/multimodal_audio_master/install.log --single-version-externally-managed install_data
+[0.556s] running egg_info
+[0.556s] writing ../../build/multimodal_audio_master/multimodal_audio_master.egg-info/PKG-INFO
+[0.556s] writing dependency_links to ../../build/multimodal_audio_master/multimodal_audio_master.egg-info/dependency_links.txt
+[0.556s] writing entry points to ../../build/multimodal_audio_master/multimodal_audio_master.egg-info/entry_points.txt
+[0.556s] writing requirements to ../../build/multimodal_audio_master/multimodal_audio_master.egg-info/requires.txt
+[0.556s] writing top-level names to ../../build/multimodal_audio_master/multimodal_audio_master.egg-info/top_level.txt
+[0.557s] reading manifest file '../../build/multimodal_audio_master/multimodal_audio_master.egg-info/SOURCES.txt'
+[0.558s] writing manifest file '../../build/multimodal_audio_master/multimodal_audio_master.egg-info/SOURCES.txt'
+[0.558s] running build
+[0.558s] running build_py
+[0.558s] running install
+[0.558s] running install_lib
+[0.559s] byte-compiling /home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/audio_debug.py to audio_debug.cpython-310.pyc
+[0.559s] running install_data
+[0.559s] running install_egg_info
+[0.559s]   File "/home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/audio_debug.py", line 35
+[0.560s]     except Keyboard
+[0.560s]                    ^
+[0.560s] SyntaxError: expected ':'
+[0.560s] 
+[0.560s] removing '/home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master-0.0.0-py3.10.egg-info' (and everything under it)
+[0.561s] Copying ../../build/multimodal_audio_master/multimodal_audio_master.egg-info to /home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master-0.0.0-py3.10.egg-info
+[0.561s] running install_scripts
+[0.574s] Installing audio_debug script to /home/pablo/master_ws/install/multimodal_audio_master/lib/multimodal_audio_master
+[0.574s] Installing audio_echo script to /home/pablo/master_ws/install/multimodal_audio_master/lib/multimodal_audio_master
+[0.574s] writing list of installed files to '/home/pablo/master_ws/build/multimodal_audio_master/install.log'
+[0.589s] Invoked command in '/home/pablo/master_ws/src/multimodal_audio_master' returned '0': PYTHONPATH=/home/pablo/master_ws/build/multimodal_audio_master/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pablo/master_ws/install/multimodal_audio_master/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/multimodal_audio_master build --build-base /home/pablo/master_ws/build/multimodal_audio_master/build install --record /home/pablo/master_ws/build/multimodal_audio_master/install.log --single-version-externally-managed install_data

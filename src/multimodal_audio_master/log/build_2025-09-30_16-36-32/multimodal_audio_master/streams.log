@@ -1,0 +1,46 @@
+[0.439s] Invoking command in '/home/pablo/master_ws/src/multimodal_audio_master': PYTHONPATH=/home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/multimodal_audio_master build --build-base /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build install --record /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/install.log --single-version-externally-managed install_data
+[0.608s] running egg_info
+[0.609s] creating build/multimodal_audio_master/multimodal_audio_master.egg-info
+[0.609s] writing build/multimodal_audio_master/multimodal_audio_master.egg-info/PKG-INFO
+[0.609s] writing dependency_links to build/multimodal_audio_master/multimodal_audio_master.egg-info/dependency_links.txt
+[0.609s] writing entry points to build/multimodal_audio_master/multimodal_audio_master.egg-info/entry_points.txt
+[0.609s] writing requirements to build/multimodal_audio_master/multimodal_audio_master.egg-info/requires.txt
+[0.609s] writing top-level names to build/multimodal_audio_master/multimodal_audio_master.egg-info/top_level.txt
+[0.609s] writing manifest file 'build/multimodal_audio_master/multimodal_audio_master.egg-info/SOURCES.txt'
+[0.611s] reading manifest file 'build/multimodal_audio_master/multimodal_audio_master.egg-info/SOURCES.txt'
+[0.611s] writing manifest file 'build/multimodal_audio_master/multimodal_audio_master.egg-info/SOURCES.txt'
+[0.611s] running build
+[0.611s] running build_py
+[0.611s] creating /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build
+[0.611s] creating /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib
+[0.611s] creating /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master
+[0.611s] copying multimodal_audio_master/__init__.py -> /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master
+[0.611s] copying multimodal_audio_master/audio_receive_save.py -> /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master
+[0.611s] copying multimodal_audio_master/audio_llm_bridge.py -> /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master
+[0.612s] copying multimodal_audio_master/audio_send_file.py -> /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master
+[0.612s] running install
+[0.612s] running install_lib
+[0.612s] creating /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master
+[0.612s] copying /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master/__init__.py -> /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master
+[0.612s] copying /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master/audio_receive_save.py -> /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master
+[0.613s] copying /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master/audio_llm_bridge.py -> /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master
+[0.613s] copying /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build/lib/multimodal_audio_master/audio_send_file.py -> /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master
+[0.613s] byte-compiling /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/__init__.py to __init__.cpython-310.pyc
+[0.613s] byte-compiling /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/audio_receive_save.py to audio_receive_save.cpython-310.pyc
+[0.613s] byte-compiling /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/audio_llm_bridge.py to audio_llm_bridge.cpython-310.pyc
+[0.614s] byte-compiling /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master/audio_send_file.py to audio_send_file.cpython-310.pyc
+[0.614s] running install_data
+[0.615s] creating /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/share/ament_index
+[0.615s] creating /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/share/ament_index/resource_index
+[0.615s] creating /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/share/ament_index/resource_index/packages
+[0.615s] copying resource/multimodal_audio_master -> /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/share/ament_index/resource_index/packages
+[0.615s] copying package.xml -> /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/share/multimodal_audio_master
+[0.615s] creating /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/share/multimodal_audio_master/launch
+[0.615s] running install_egg_info
+[0.616s] Copying build/multimodal_audio_master/multimodal_audio_master.egg-info to /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages/multimodal_audio_master-0.0.0-py3.10.egg-info
+[0.616s] running install_scripts
+[0.632s] Installing audio_llm_bridge script to /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/multimodal_audio_master
+[0.632s] Installing audio_receive_save script to /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/multimodal_audio_master
+[0.632s] Installing audio_send_file script to /home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/multimodal_audio_master
+[0.632s] writing list of installed files to '/home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/install.log'
+[0.650s] Invoked command in '/home/pablo/master_ws/src/multimodal_audio_master' returned '0': PYTHONPATH=/home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pablo/master_ws/src/multimodal_audio_master/install/multimodal_audio_master/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/multimodal_audio_master build --build-base /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/build install --record /home/pablo/master_ws/src/multimodal_audio_master/build/multimodal_audio_master/install.log --single-version-externally-managed install_data
